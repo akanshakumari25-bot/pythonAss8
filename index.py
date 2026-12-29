@@ -22,7 +22,6 @@ def calculate_fine(late_days, book_type="standard", premium=False):
     return fine
 
 
-# Test Cases
 
 print(calculate_fine(3))
 print(calculate_fine(7))
